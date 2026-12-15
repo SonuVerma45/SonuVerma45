@@ -1,11 +1,9 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Sonu Verma
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=SONU%20VERMA&fontSize=55&fontColor=00E5FF&fontAlignY=38&desc=MERN%20STACK%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
-### 🚀 MERN Stack Developer | Full Stack Web Developer
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB;Turning+Ideas+Into+Reality;Learning+%7C+Building+%7C+Growing" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&height=55&lines=Full+Stack+Web+Developer;MERN+Stack+Developer;Building+Modern+Web+Experiences;Turning+Ideas+Into+Reality" />
 
 </div>
 
@@ -13,62 +11,66 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Sonu Verma**, a passionate Full Stack Developer from India 🇮🇳.
+Hi! I'm **Sonu Verma**, a Full Stack Web Developer from India.
 
-- 💻 Focused on MERN Stack Development.
-- 🚀 Building responsive and user-friendly web applications.
-- 🌱 Improving my skills in Backend Development.
-- 🎯 Interested in real-world projects and problem-solving.
-- 🤝 Open to Freelance Projects and Internship Opportunities.
+I enjoy creating modern, responsive and user-friendly web applications. My focus is on building practical projects and continuously improving my development skills.
 
----
-
-## ⚡ My Tech Stack
-
-### Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
-</p>
-
-### Backend & Database
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
-</p>
-
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+- 🚀 Specializing in MERN Stack Development.
+- 💻 Developing responsive frontend experiences.
+- ⚙️ Learning backend architecture and REST APIs.
+- 🎯 Interested in solving real-world problems.
+- 🤝 Open to Freelance Work and Internship Opportunities.
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Technology |
-|---|---|---|
-| E-Commerce Website | Online shopping platform | MERN Stack |
-| Music Streaming Website | Music discovery and streaming | MERN Stack |
-| Personal Portfolio | Developer portfolio | React.js |
-
-*Project links will be added as each project is published.*
-
----
-
-## 📊 GitHub Analytics
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SonuVerma45&show_icons=true&theme=tokyonight&hide_border=true" />
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SonuVerma45&layout=compact&theme=tokyonight&hide_border=true" />
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
 
-<img width="95%" src="https://streak-stats.demolab.com?user=SonuVerma45&theme=tokyonight&hide_border=true" />
+### Development Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🚀 My Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/SonuVerma45/SoftproInnovation">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SonuVerma45&repo=SoftproInnovation&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+**More projects coming soon!**
+
+---
+
+## 📊 GitHub Performance
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SonuVerma45&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SonuVerma45&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=SonuVerma45&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect
 
 <div align="center">
 
@@ -86,10 +88,12 @@ Hello! I'm **Sonu Verma**, a passionate Full Stack Developer from India 🇮🇳
 
 <div align="center">
 
-### 💡 "Code. Create. Innovate. Repeat."
+### 💎 LEARN • BUILD • INNOVATE
 
-**Thanks for visiting my profile! ⭐**
+*Building my future, one line of code at a time.*
 
-<img src="https://komarev.com/ghpvc/?username=SonuVerma45&label=Profile%20Views&color=00D9FF&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=SonuVerma45&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
 
 </div>
