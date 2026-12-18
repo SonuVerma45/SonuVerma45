@@ -1,0 +1,19 @@
+{
+  "name": "roleflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "mongodb": "^6.16.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "simple-icons": "^13.21.0"
+  }
+}
